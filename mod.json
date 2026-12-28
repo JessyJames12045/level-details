@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2081", "win": "2.2081" },
+    "version": "v1.0.0",
+    "id": "jj12045.tiny-stats",
+    "name": "Tiny Stats",
+    "developer": "jj12045",
+    "description": "Shows Active, Particles, Move, Rotate and Scale counts while you play."
+}
