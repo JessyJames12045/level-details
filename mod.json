@@ -1,9 +1,100 @@
 {
-    "geode": "6.1.0",
-    "gd": { "android": "2.2091", "win": "2.2091" },
-    "version": "v1.0.0",
+    "geode": "6.2.0",
+    "gd": {
+        "android": "2.2091",
+        "win": "2.2091"
+    },
+    "version": "v1.1.0",
     "id": "jj12045.tiny-stats",
     "name": "Tiny Stats",
     "developer": "jj12045",
-    "description": "Shows Active, Particles, Move, Rotate and Scale counts while you play."
+    "description": "Shows Active, Particles, Move, Rotate and Scale counts while you play.",
+    "settings": {
+        "show": {
+            "type": "bool",
+            "name": "Show Stats",
+            "default": true
+        },
+        "pos-x": {
+            "type": "float",
+            "name": "Position X",
+            "default": 75,
+            "min": 0,
+            "max": 500
+        },
+        "scale": {
+            "type": "float",
+            "name": "Text Size",
+            "default": 0.3,
+            "min": 0.1,
+            "max": 1
+        },
+        "title-main": {
+            "type": "title",
+            "name": "Main"
+        },
+        "active": {
+            "type": "bool",
+            "name": "Active",
+            "default": true
+        },
+        "particles": {
+            "type": "bool",
+            "name": "Particles",
+            "default": true
+        },
+        "particlec": {
+            "type": "bool",
+            "name": "ParticleC",
+            "default": true
+        },
+        "title-perf": {
+            "type": "title",
+            "name": "Perf"
+        },
+        "move": {
+            "type": "bool",
+            "name": "Move",
+            "default": true
+        },
+        "rotate": {
+            "type": "bool",
+            "name": "Rotate",
+            "default": true
+        },
+        "scale-count": {
+            "type": "bool",
+            "name": "Scale",
+            "default": true
+        },
+        "follow": {
+            "type": "bool",
+            "name": "Follow",
+            "default": true
+        },
+        "title-area": {
+            "type": "title",
+            "name": "Area"
+        },
+        "area-move": {
+            "type": "bool",
+            "name": "Area Move",
+            "default": true
+        },
+        "area-rotate": {
+            "type": "bool",
+            "name": "Area Rotate",
+            "default": true
+        },
+        "area-scale": {
+            "type": "bool",
+            "name": "Area Scale",
+            "default": true
+        },
+        "area-colop": {
+            "type": "bool",
+            "name": "ColOp",
+            "default": true
+        }
+    }
 }
