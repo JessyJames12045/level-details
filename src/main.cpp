@@ -8,8 +8,8 @@ class $modify(StatsPlayLayer, PlayLayer) {
         CCLabelBMFont* label = nullptr;
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
 
         auto label = CCLabelBMFont::create("", "bigFont.fnt");
         label->setAnchorPoint({0.f, 1.f});
